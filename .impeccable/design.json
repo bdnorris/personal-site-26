@@ -275,6 +275,86 @@
         "role": "secondary",
         "displayName": "Autumn Lichen Ink",
         "canonical": "#cfd68e"
+      },
+      "holiday-ink": {
+        "role": "neutral",
+        "displayName": "Holiday Pine Ink",
+        "canonical": "#1c2a24"
+      },
+      "holiday-paper": {
+        "role": "neutral",
+        "displayName": "Holiday Snow Paper",
+        "canonical": "#f5f3ec"
+      },
+      "holiday-mute": {
+        "role": "neutral",
+        "displayName": "Holiday Muted Pine",
+        "canonical": "#4b5b53"
+      },
+      "holiday-card": {
+        "role": "neutral",
+        "displayName": "Holiday Snow Card",
+        "canonical": "#fcfbf6"
+      },
+      "holiday-cranberry": {
+        "role": "primary",
+        "displayName": "Holiday Cranberry",
+        "canonical": "#ae1f37"
+      },
+      "holiday-cranberry-fill": {
+        "role": "primary",
+        "displayName": "Holiday Cranberry Fill",
+        "canonical": "#951a2f"
+      },
+      "holiday-evergreen": {
+        "role": "secondary",
+        "displayName": "Holiday Evergreen",
+        "canonical": "#2a7350"
+      },
+      "holiday-evergreen-ink": {
+        "role": "secondary",
+        "displayName": "Holiday Evergreen Ink",
+        "canonical": "#1c5a3e"
+      },
+      "holiday-gold": {
+        "role": "secondary",
+        "displayName": "Holiday Gilt",
+        "canonical": "#e2b24c"
+      },
+      "holiday-ink-night": {
+        "role": "neutral",
+        "displayName": "Holiday Frost",
+        "canonical": "#edf1ea"
+      },
+      "holiday-paper-night": {
+        "role": "neutral",
+        "displayName": "Holiday Evergreen Night",
+        "canonical": "#0c1914"
+      },
+      "holiday-mute-night": {
+        "role": "neutral",
+        "displayName": "Holiday Night Mute",
+        "canonical": "#a3b5ab"
+      },
+      "holiday-card-night": {
+        "role": "neutral",
+        "displayName": "Holiday Night Card",
+        "canonical": "#14251d"
+      },
+      "holiday-berry-night": {
+        "role": "primary",
+        "displayName": "Holiday Holly Berry",
+        "canonical": "#f26d7f"
+      },
+      "holiday-pine-night": {
+        "role": "secondary",
+        "displayName": "Holiday Pine",
+        "canonical": "#7fc79c"
+      },
+      "holiday-pine-ink-night": {
+        "role": "secondary",
+        "displayName": "Holiday Pine Ink",
+        "canonical": "#9bd6b2"
       }
     },
     "typographyMeta": {
@@ -388,7 +468,7 @@
       "kind": "custom",
       "refersTo": "nav-link",
       "description": "Paired controls: the season toggle enables the live seasonal layer (set in src/lib/seasons.ts), while light/dark switches between its two stocks. The season icon swaps from its off to on emoji when active.",
-      "html": "<div class=\"ds-theme-controls\"><button class=\"ds-theme-toggle\" type=\"button\"><span class=\"ds-theme-dot\" aria-hidden=\"true\"></span>Switch to dark</button><button class=\"ds-season-toggle\" type=\"button\" aria-pressed=\"true\"><span class=\"ds-season-icon\" aria-hidden=\"true\">🍁</span>Autumn</button></div>",
+      "html": "<div class=\"ds-theme-controls\"><button class=\"ds-theme-toggle\" type=\"button\"><span class=\"ds-theme-dot\" aria-hidden=\"true\"></span>Switch to dark</button><button class=\"ds-season-toggle\" type=\"button\" aria-pressed=\"true\"><span class=\"ds-season-icon\" aria-hidden=\"true\">★</span>Holiday</button></div>",
       "css": ".ds-theme-controls { display: flex; align-items: center; gap: 2px; } .ds-theme-toggle, .ds-season-toggle { display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 4px 10px; border: 0; background: transparent; color: var(--mute, #47606a); font-family: \"Roboto Mono\", monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; transition: color 0.25s ease; } .ds-theme-toggle:hover, .ds-season-toggle:hover, .ds-season-toggle[aria-pressed=\"true\"] { color: var(--ink, #12414f); } .ds-theme-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--acc2, #fe6d73); box-shadow: inset 0 0 0 3px var(--paper, #fef9ef); } .ds-season-icon { display: block; color: var(--acc, #227c9d); } .ds-season-toggle[aria-pressed=\"true\"] .ds-season-icon { color: var(--acc2, #fe6d73); } .ds-theme-toggle:focus-visible, .ds-season-toggle:focus-visible { outline: 2px solid var(--acc, #227c9d); outline-offset: 3px; }"
     },
     {

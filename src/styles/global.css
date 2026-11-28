@@ -14,6 +14,7 @@
 /* Hallmark · answered F8 · the skill, featured and filter rises are one scroll-linked rise applied to three lists, and reduced motion removes all of it */
 @import "./seasons/halloween.css";
 @import "./seasons/autumn.css";
+@import "./seasons/holiday.css";
 
 :root {
   color-scheme: light;
