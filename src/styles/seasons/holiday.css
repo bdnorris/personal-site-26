@@ -7,37 +7,40 @@
  * Keep all text pairs at WCAG 2.2 AA.
  */
 
-/* Holiday primitives. The stock blocks below map them onto the semantic tokens. */
+/* Holiday primitives. The stock blocks below map them onto the semantic tokens.
+ * Roles: evergreen leads (links, fills, focus, selection, hero accent), so Holiday
+ * never reads as Autumn's red-first stock. Cranberry is the label ink (card meta,
+ * numerals, the star). Gilt is the spark: the small dots, the caret, band numerals. */
 :root {
   --holiday-ink: #1c2a24;
   --holiday-paper: #f5f3ec;
   --holiday-mute: #4b5b53;
   --holiday-line: rgba(28, 42, 36, 0.18);
   --holiday-card: #fcfbf6;
-  --holiday-acc: #ae1f37;
-  --holiday-acc-fill: #951a2f;
-  --holiday-acc2: #2a7350;
+  --holiday-acc: #1f5f45;
+  --holiday-acc-fill: #1a5039;
+  --holiday-acc2: #a87a1c;
   --holiday-onacc: #fcfbf6;
-  --holiday-acc2ink: #1c5a3e;
-  --holiday-acc2soft: #dcebe1;
-  --holiday-onacc2: #fcfbf6;
+  --holiday-acc2ink: #a81e36;
+  --holiday-acc2soft: #f3e6c4;
+  --holiday-onacc2: #1c2a24;
   --holiday-band-acc: #e2b24c;
   --holiday-ink-night: #edf1ea;
   --holiday-paper-night: #0c1914;
   --holiday-mute-night: #a3b5ab;
   --holiday-line-night: rgba(237, 241, 234, 0.18);
   --holiday-card-night: #14251d;
-  --holiday-acc-night: #f26d7f;
-  --holiday-acc-fill-night: #f26d7f;
-  --holiday-acc2-night: #7fc79c;
+  --holiday-acc-night: #7fc79c;
+  --holiday-acc-fill-night: #7fc79c;
+  --holiday-acc2-night: #e2b24c;
   --holiday-onacc-night: #0c1914;
-  --holiday-acc2ink-night: #9bd6b2;
-  --holiday-acc2soft-night: #16301f;
+  --holiday-acc2ink-night: #ea5a6e;
+  --holiday-acc2soft-night: #2a2410;
   --holiday-onacc2-night: #0c1914;
   --holiday-band-acc-night: #951a2f;
 }
 
-/* Holiday light — Fresh Snow: cranberry and evergreen on snow paper. */
+/* Holiday light — Fresh Snow: evergreen, cranberry and gilt on snow paper. */
 :root[data-season="holiday"][data-theme="light"] {
   color-scheme: light;
   --ink: var(--holiday-ink);
@@ -56,7 +59,7 @@
   --texblend: luminosity;
 }
 
-/* Holiday dark — Silent Night: holly berry and pine against a deep evergreen night. */
+/* Holiday dark — Silent Night: pine, holly berry and candle gold against an evergreen night. */
 :root[data-season="holiday"][data-theme="dark"] {
   color-scheme: dark;
   --ink: var(--holiday-ink-night);

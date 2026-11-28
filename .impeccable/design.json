@@ -296,6 +296,91 @@
         "displayName": "Holiday Snow Card",
         "canonical": "#fcfbf6"
       },
+      "holiday-evergreen": {
+        "role": "primary",
+        "displayName": "Holiday Evergreen",
+        "canonical": "#1f5f45"
+      },
+      "holiday-evergreen-fill": {
+        "role": "primary",
+        "displayName": "Holiday Evergreen Fill",
+        "canonical": "#1a5039"
+      },
+      "holiday-cranberry-ink": {
+        "role": "secondary",
+        "displayName": "Holiday Cranberry",
+        "canonical": "#a81e36"
+      },
+      "holiday-gilt": {
+        "role": "secondary",
+        "displayName": "Holiday Gilt",
+        "canonical": "#a87a1c"
+      },
+      "holiday-gilt-band": {
+        "role": "secondary",
+        "displayName": "Holiday Gilt Band",
+        "canonical": "#e2b24c"
+      },
+      "holiday-ink-night": {
+        "role": "neutral",
+        "displayName": "Holiday Frost",
+        "canonical": "#edf1ea"
+      },
+      "holiday-paper-night": {
+        "role": "neutral",
+        "displayName": "Holiday Evergreen Night",
+        "canonical": "#0c1914"
+      },
+      "holiday-mute-night": {
+        "role": "neutral",
+        "displayName": "Holiday Night Mute",
+        "canonical": "#a3b5ab"
+      },
+      "holiday-card-night": {
+        "role": "neutral",
+        "displayName": "Holiday Night Card",
+        "canonical": "#14251d"
+      },
+      "holiday-pine-night": {
+        "role": "primary",
+        "displayName": "Holiday Pine",
+        "canonical": "#7fc79c"
+      },
+      "holiday-berry-night": {
+        "role": "secondary",
+        "displayName": "Holiday Holly Berry",
+        "canonical": "#ea5a6e"
+      },
+      "holiday-gold-night": {
+        "role": "secondary",
+        "displayName": "Holiday Candle Gold",
+        "canonical": "#e2b24c"
+      },
+      "holiday-cranberry-band-night": {
+        "role": "secondary",
+        "displayName": "Holiday Cranberry Band",
+        "canonical": "#951a2f"
+      },
+      "holiday-ink": {
+        "role": "neutral",
+        "displayName": "Holiday Pine Ink",
+        "canonical": "#1c2a24"
+      },
+      "holiday-paper": {
+        "role": "neutral",
+        "displayName": "Holiday Snow Paper",
+        "canonical": "#f5f3ec"
+      },
+      "holiday-mute": {
+        "role": "neutral",
+        "displayName": "Holiday Muted Pine",
+        "canonical": "#4b5b53"
+      },
+      "holiday-card": {
+        "role": "neutral",
+        "displayName": "Holiday Snow Card",
+        "canonical": "#fcfbf6"
+      },
       "holiday-cranberry": {
         "role": "primary",
         "displayName": "Holiday Cranberry",
