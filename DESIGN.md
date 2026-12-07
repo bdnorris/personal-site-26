@@ -50,6 +50,23 @@ colors:
   autumn-maple-night: "#e57a43"
   autumn-moss-night: "#bcc56c"
   autumn-moss-ink-night: "#cfd68e"
+  holiday-ink: "#1c2a24"
+  holiday-paper: "#f5f3ec"
+  holiday-mute: "#4b5b53"
+  holiday-card: "#fcfbf6"
+  holiday-evergreen: "#1f5f45"
+  holiday-evergreen-fill: "#1a5039"
+  holiday-cranberry-ink: "#a81e36"
+  holiday-gilt: "#a87a1c"
+  holiday-gilt-band: "#e2b24c"
+  holiday-ink-night: "#edf1ea"
+  holiday-paper-night: "#0c1914"
+  holiday-mute-night: "#a3b5ab"
+  holiday-card-night: "#14251d"
+  holiday-pine-night: "#7fc79c"
+  holiday-berry-night: "#ea5a6e"
+  holiday-gold-night: "#e2b24c"
+  holiday-cranberry-band-night: "#951a2f"
 typography:
   display:
     fontFamily: "termina, system-ui, sans-serif"
@@ -193,7 +210,9 @@ Seasons are visitor-controlled overprints with two stocks each. One season is li
 
 Every season sets the same tokens for both stocks: `color-scheme`, `--ink`, `--paper`, `--mute`, `--line`, `--card`, `--acc`, `--acc-fill`, `--acc2`, `--onacc`, `--acc2ink`, `--acc2soft`, `--onacc2`, `--band-acc`, `--texblend`. `--band-acc` sets the numerals on the inverted philosophy band, which needs its own value because the band inverts and `--acc2` cannot pass on both grounds. In light stocks the print grain blends with `luminosity` so it takes the paper's hue instead of staying teal. Text selection uses the primary fill while any season is active.
 
-**Autumn (live).** Light is **Harvest**: Bark Ink (`autumn-ink`) on Oat Paper (`autumn-paper`), with Maple (`autumn-maple`, filled as `autumn-maple-fill`) and Moss (`autumn-moss`, labels in `autumn-moss-ink`); band numerals in Straw (`autumn-straw`). Dark is **Woodsmoke**: Linen (`autumn-ink-night`) on Bark (`autumn-paper-night`), with Ember Maple (`autumn-maple-night`, also the fill) and Lichen (`autumn-moss-night`, labels in `autumn-moss-ink-night`); band numerals in Maple Fill. Maple and moss deliberately avoid Halloween's pumpkin/gold/navy so the two seasons read as distinct.
+**Holiday (live).** A Christmas palette under the "Holiday" label: evergreen, cranberry and gilt. Light is **Fresh Snow**: Pine Ink (`holiday-ink`) on Snow Paper (`holiday-paper`). Evergreen (`holiday-evergreen`, filled as `holiday-evergreen-fill`) leads: links, buttons, focus, selection and the hero accent. Cranberry (`holiday-cranberry-ink`) is the label ink for card meta, case numerals, code strings and the star. Gilt (`holiday-gilt`) takes the small sparks (theme dot, footer caret, code dot) and Gilt Band (`holiday-gilt-band`) the band numerals. Dark is **Silent Night**: Frost (`holiday-ink-night`) on Evergreen Night (`holiday-paper-night`), with Pine (`holiday-pine-night`, also the fill) leading, Holly Berry (`holiday-berry-night`) as label ink, Candle Gold (`holiday-gold-night`) for the sparks, and band numerals in Cranberry Band (`holiday-cranberry-band-night`). Holiday deliberately splits `--acc2` (gilt marks) from `--acc2ink` (cranberry labels) so all three colors show. Putting green first keeps it distinct from Autumn's red-first stock, which shares its lightness, and keeps the warm color rare, as the base system does. The toggle mark is a five-point star.
+
+**Autumn (archived).** Light is **Harvest**: Bark Ink (`autumn-ink`) on Oat Paper (`autumn-paper`), with Maple (`autumn-maple`, filled as `autumn-maple-fill`) and Moss (`autumn-moss`, labels in `autumn-moss-ink`); band numerals in Straw (`autumn-straw`). Dark is **Woodsmoke**: Linen (`autumn-ink-night`) on Bark (`autumn-paper-night`), with Ember Maple (`autumn-maple-night`, also the fill) and Lichen (`autumn-moss-night`, labels in `autumn-moss-ink-night`); band numerals in Maple Fill. Maple and moss deliberately avoid Halloween's pumpkin/gold/navy so the two seasons read as distinct.
 
 **Halloween (archived).** Light is **Jack-o'-Lantern**: Umber Ink (`halloween-ink`) on Lantern Paper (`halloween-paper`), with Carved Pumpkin (`halloween-orange`, filled as `halloween-orange-fill`) and Candle Flame (`halloween-gold`, labels in `halloween-gold-ink`); band numerals in gold. Dark is **Midnight**: Moonlight (`halloween-ink-night`) on Night Sky navy (`halloween-paper-night`), with bright Pumpkin (`halloween-orange-night`, also the fill) and Harvest Moon gold (`halloween-gold-night`); band numerals in deep pumpkin `#9a3800`. Orange stays the primary in both stocks so the light/dark switch reads as one theme.
 

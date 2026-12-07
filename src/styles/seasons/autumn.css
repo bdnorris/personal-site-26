@@ -1,5 +1,5 @@
 /*
- * Season: Autumn
+ * Season: Autumn (archived — reactivate via ACTIVE_SEASON_ID in src/lib/seasons.ts)
  *
  * Every season file must set the same semantic tokens for both stocks:
  * color-scheme, --ink, --paper, --mute, --line, --card, --acc, --acc-fill,
