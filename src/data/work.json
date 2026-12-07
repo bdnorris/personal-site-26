@@ -209,7 +209,7 @@
         },
         {
           "title": "Gravity Forms for complex form needs",
-          "body": "Gravity Forms handles contact forms, lead capture, and any more complex form requirements. Conditional logic, multi-step forms, third-partyintegrations and more. It's a reliable solution that clients can manage themselves without developer involvement."
+          "body": "Gravity Forms handles contact forms, lead capture, and any more complex form requirements. Conditional logic, multi-step forms, third-party integrations and more. It's a reliable solution that clients can manage themselves without developer involvement."
         }
       ],
       "outcome": [
@@ -483,7 +483,7 @@
   {
     "id": "accessibility-dev-training",
     "title": "Accessibility Dev Training",
-    "blurb": "A living accessibility reference and training document written for a team of six developers.",
+    "blurb": "A living accessibility reference and training document written for a small team of developers.",
     "category": "Education / Research",
     "year": "2020",
     "stack": ["Notion"],
