@@ -255,7 +255,7 @@ h1, h2 {
 
 .acc {
   display: inline-block;
-  font-size: 1.18em;
+  font-size: 1em;
   line-height: 0.9;
   font-weight: 400;
   font-family: var(--font-serif);

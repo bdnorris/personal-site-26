@@ -222,6 +222,52 @@
     }
   },
   {
+    "id": "launch-checklist",
+    "title": "Website Launch Checklist",
+    "blurb": "A launch checklist for web teams that remembers your progress and reminds you of the things that are easy to forget.",
+    "category": "Tools / Experiments",
+    "year": "2026",
+    "stack": ["Nuxt"],
+    "links": [
+      { "label": "Live site", "href": "https://pre-launch-checklist.netlify.app" }
+    ],
+    "featured": false,
+    "hero": {
+      "hint": "A screenshot of the Website Launch Checklist with several sections partly checked off",
+      "alt": "[Describe the screenshot: the checklist with progress shown for each section and overall.]",
+      "src": "/images/hero_checklist.webp"
+    },
+    "case": {
+      "client": "Personal",
+      "role": "Sole developer",
+      "lede": "A launch checklist for web teams that remembers your progress and reminds you of the things that are easy to forget.",
+      "context": [
+        "An ever-evolving project, what started as a basic text list became something more useful when I shared it with the team: you can check things off, and it saves your state through a browser restart. Recently updated and redesigned for better usability and to keep it up to date."
+      ],
+      "roleDetail": "Sole developer and designer. Built for my own use and shared with anyone launching sites.",
+      "decisions": [
+        {
+          "title": "Explain each item and link to more information",
+          "body": "The checklist covers 100+ items across 14 categories. Each item includes a short explanation and a link to a source such as MDN, the W3C, or Google Search Central, so you can find more information if needed."
+        },
+        {
+          "title": "Make the list fit the project",
+          "body": "A phase filter narrows the list to what matters now, and project toggles for features. Progress is shown for each section and overall."
+        },
+        {
+          "title": "Local storage instead of accounts",
+          "body": "Progress is saved in the browser's local storage, so there is nothing to sign up for and no server to run. [ADD: one sentence on why you chose this.]"
+        }
+      ],
+      "outcome": [
+        "A working checklist that I use and keep adding to. It guides a launch without needing an account, and it surfaces the small, easy-to-forget items that tend to cause the most trouble."
+      ],
+      "reflections": [
+        "The checklist is never finished. Standards and tools change, so I review the items regularly."
+      ]
+    }
+  },
+  {
     "id": "fluid-type-tester",
     "title": "Fluid Type Tester",
     "blurb": "A personal tool for testing fluid and static type scales in the browser",
